@@ -13,7 +13,7 @@
 - 👯 I’m looking to collaborate on ...
 -->
 
-I am a 22 years old Electrical & Electronics Engineer. I graduated from Istanbul Bilgi University in 2026 as a bachelor's student and I'm looking for work. My interests in this field are Communications & Signal Processing and Hardware Design & Testing. Across my R&D and corporate broadcast internships, I gained hands-on exposure to defense-oriented PCB assembly (SMD/THT), prototyping, and engineering testing, while also experiencing a corporate work environment with 24/7 uninterrupted operations—observing cross-departmental workflows and adapting to structured processes and a disciplined engineering culture.
+I am a 22-year-old Electrical & Electronics Engineer who graduated with a B.Sc. from Istanbul Bilgi University in 2026, and I am currently seeking engineering opportunities. My core areas of interest include Communications & Signal Processing, and Hardware Design & Testing. Across my R&D and corporate broadcast internships, I gained hands-on exposure to defense-oriented PCB assembly (SMD/THT), prototyping, and engineering testing, while also experiencing a corporate work environment with 24/7 uninterrupted operations—observing cross-departmental workflows and adapting to structured processes and a disciplined engineering culture.
 
 - 🔭 I’m currently researching at the intersection of machine learning and databases with the [IDEA Lab](http://web.engr.oregonstate.edu/~termehca/)
 - 💬 Brainstorm with me over tech, algorithms, career, and music 
