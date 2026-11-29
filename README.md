@@ -15,6 +15,12 @@
 
 I am a 22-year-old Electrical & Electronics Engineer who graduated with a B.Sc. from Istanbul Bilgi University in 2026, and I am currently seeking engineering opportunities. My core areas of interest include Communications & Signal Processing, and Hardware Design & Testing. Across my R&D and corporate broadcast internships, I gained hands-on exposure to defense-oriented PCB assembly (SMD/THT), prototyping, and engineering testing, while also experiencing a corporate work environment with 24/7 uninterrupted operations—observing cross-departmental workflows and adapting to structured processes and a disciplined engineering culture.
 
+:mortar_board: B.Sc. in Electrical & Electronics Engineering, Istanbul Bilgi University(2022-2026)
+
+:satellite: Area of Interest: Communications & Signal Processing, Power Electronics, Hardware Design & Testing
+
+:briefcase: Open to: Hardware Design, Embedded Systems, Signal Processing & R&D Engineering roles
+
 - 🔭 I’m currently researching at the intersection of machine learning and databases with the [IDEA Lab](http://web.engr.oregonstate.edu/~termehca/)
 - 💬 Brainstorm with me over tech, algorithms, career, and music 
 - 📫 How to reach me: rsjcoepit@gmail.com
