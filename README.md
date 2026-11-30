@@ -23,6 +23,7 @@ I am a 22-year-old Electrical & Electronics Engineer who graduated with a B.Sc. 
 ![Flutter](https://img.shields.io/badge/-Flutter-black?logo=flutter&style=social)&nbsp;&nbsp;
 ![C++](https://img.shields.io/badge/-C%2B%2B-black?logo=cplusplus&style=social)&nbsp;&nbsp;
 ![LATEX](https://img.shields.io/badge/-LATEX-black?logo=latex&style=social)&nbsp;&nbsp;
+![Firebase](https://img.shields.io/badge/-Firebase-black?logo=firebase&style=social)&nbsp;&nbsp;
 
 
 📫 Contact
