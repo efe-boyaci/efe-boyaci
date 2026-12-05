@@ -37,7 +37,7 @@ Designed and simulated 15W and 120W open-loop isolated flyback converter topolog
 
 ###  Embedded Control & Power Interface PCB (Security Board Draft)
 Created a multi-block PCB design draft in Altium Designer during my Hardware R&D internship at DMY Elektronik, integrating an STM32F103C8T6 microcontroller, an ESP32-WROOM-32 module, relay outputs, power conditioning, and a sensor interface with custom libraries, 3D STEP models, and pre-routing component placement.  
-`Altium Designer` `STM32` `ESP32` `PCB Design` `3D STEP` 🔗 [Repository](#)
+`Altium Designer` `PCB Design` 🔗 [Repository](#)
 
 ###  Boost Converter Flashlight
 Designed and explored a step-up (boost) converter circuit for flashlight/LED driving applications, focusing on voltage elevation, component selection, and circuit behavior.  
