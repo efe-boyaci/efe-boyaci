@@ -25,6 +25,24 @@ I am a 22-year-old Electrical & Electronics Engineer who graduated with a B.Sc. 
 ![LATEX](https://img.shields.io/badge/-LATEX-black?logo=latex&style=social)&nbsp;&nbsp;
 ![Firebase](https://img.shields.io/badge/-Firebase-black?logo=firebase&style=social)&nbsp;&nbsp;
 
+## **Featured Projects:**
+
+###  Disposable Piezoresistive MEMS Airflow Sensor & Mobile App — Graduation Project
+Developed a disposable piezoresistive MEMS airflow sensor system paired with a cross-platform Flutter mobile application. Amplified differential sensor signals through a Wheatstone bridge and instrumentation amplifier stage, processed and filtered data using median and IIR low-pass filters with numerical volume integration on ESP32 and PC workflows to generate flow-volume plots, designed the 3D outer casing in Autodesk Fusion, and integrated the mobile app with Firebase and REST APIs.  
+`MEMS` `Signal Processing` `Flutter` `Firebase` `Autodesk Fusion` 🔗 [Repository](#)
+
+###  Isolated Flyback SMPS Design & Simulation (15W & 120W)
+Designed and simulated 15W and 120W open-loop isolated flyback converter topologies in LTspice during my Hardware R&D internship at DMY Elektronik (ASSAN Elektronik), alongside an initial 15W Altium Designer schematic and component placement draft prior to trace routing.  
+`LTspice` `Altium Designer` `Power Electronics` `Flyback` `Simulation` 🔗 [Repository](#)
+
+###  Embedded Control & Power Interface PCB (Security Board Draft)
+Created a multi-block PCB design draft in Altium Designer during my Hardware R&D internship at DMY Elektronik, integrating an STM32F103C8T6 microcontroller, an ESP32-WROOM-32 module, relay outputs, power conditioning, and a sensor interface with custom libraries, 3D STEP models, and pre-routing component placement.  
+`Altium Designer` `STM32` `ESP32` `PCB Design` `3D STEP` 🔗 [Repository](#)
+
+###  Boost Converter Flashlight
+Designed and explored a step-up (boost) converter circuit for flashlight/LED driving applications, focusing on voltage elevation, component selection, and circuit behavior.  
+`Power Electronics` `Boost Converter` `Circuit Design` `Hardware` 🔗 [Repository](#)
+
 
 📫 Contact
 
