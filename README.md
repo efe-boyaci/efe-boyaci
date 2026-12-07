@@ -33,15 +33,15 @@ Developed a disposable piezoresistive MEMS airflow sensor system paired with a c
 
 ###  Isolated Flyback SMPS Design & Simulation (15W & 120W)
 Designed and simulated 15W and 120W open-loop isolated flyback converter topologies in LTspice during my Hardware R&D internship at DMY Elektronik (ASSAN Elektronik), alongside an initial 15W Altium Designer schematic and component placement draft prior to trace routing.  
-`LTspice` `Altium Designer` `Power Electronics` `Flyback` `Simulation` 🔗 [Repository](#)
+`LTspice` `Altium Designer` `Power Electronics` `Flyback` `Simulation` 🔗 [Repository](https://github.com/efe-boyaci/15W-120W-Isolated-Flyback-SMPS-Design-and-PCB-Layout)
 
 ###  Embedded Control & Power Interface PCB (Security Board Draft)
 Created a multi-block PCB design draft in Altium Designer during my Hardware R&D internship at DMY Elektronik, integrating an STM32F103C8T6 microcontroller, an ESP32-WROOM-32 module, relay outputs, power conditioning, and a sensor interface with custom libraries, 3D STEP models, and pre-routing component placement.  
-`Altium Designer` `PCB Design` 🔗 [Repository](#)
+`Altium Designer` `PCB Design` 🔗 [Repository](https://github.com/efe-boyaci/Security-Board-PCB-Design)
 
 ###  Boost Converter Flashlight
 Designed and explored a step-up (boost) converter circuit for flashlight/LED driving applications, focusing on voltage elevation, component selection, and circuit behavior.  
-`Power Electronics` `Boost Converter` `Circuit Design` `Hardware` 🔗 [Repository](#)
+`Power Electronics` `Boost Converter` `Circuit Design` `Hardware` 🔗 [Repository](https://github.com/efe-boyaci/Boost-Converter-Based-LED-Flashlight)
 
 
 📫 Contact
