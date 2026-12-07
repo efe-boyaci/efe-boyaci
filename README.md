@@ -27,7 +27,7 @@ I am a 22-year-old Electrical & Electronics Engineer who graduated with a B.Sc. 
 
 ## **Featured Projects:**
 
-###  Disposable Piezoresistive MEMS Airflow Sensor & Mobile App — Graduation Project
+###  Smart Spirometry System for Disposable Piezoresistive MEMS Airflow Sensors — Graduation Project
 Developed a disposable piezoresistive MEMS airflow sensor system paired with a cross-platform Flutter mobile application. Amplified differential sensor signals through a Wheatstone bridge and instrumentation amplifier stage, processed and filtered data using median and IIR low-pass filters with numerical volume integration on ESP32 and PC workflows to generate flow-volume plots, designed the 3D outer casing in Autodesk Fusion, and integrated the mobile app with Firebase and REST APIs.  
 `MEMS` `Signal Processing` `Flutter` `Firebase` `Autodesk Fusion` 🔗 [Repository](#)
 
